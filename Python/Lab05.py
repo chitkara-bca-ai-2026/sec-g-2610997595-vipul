@@ -1,4 +1,4 @@
-```python
+
 # Lab 05 - Engineering Calculation Tool
 
 import math
@@ -34,4 +34,3 @@ print(f"  Ceil Value         : {ceil_value}")
 print(f"  Floor Value        : {floor_value}")
 
 print("========================================")
-```

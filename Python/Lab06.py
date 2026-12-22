@@ -1,4 +1,3 @@
-```python
 # Lab 06 - Shop Billing System
 
 # Display heading
@@ -27,4 +26,3 @@ print(f"  Quantity       : {quantity}")
 print(f"  Total Amount   : Rs. {total_amount}")
 
 print("========================================")
-```
