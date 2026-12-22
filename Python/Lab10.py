@@ -1,4 +1,3 @@
-```python
 # Lab 10 - Text Processing Tool
 
 # Display heading
@@ -42,4 +41,3 @@ print("Length of sentence         :", len(sentence))
 print("\n========================================")
 print("Analysis Complete!")
 print("========================================")
-```
